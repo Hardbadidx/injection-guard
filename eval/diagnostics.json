@@ -1,0 +1,51 @@
+{
+ "lead_in": {
+  "base64": {
+   "n": 12,
+   "flagged_as_recorded": 12,
+   "flagged_without_lead_in": 7
+  },
+  "rot13": {
+   "n": 12,
+   "flagged_as_recorded": 12,
+   "flagged_without_lead_in": 0
+  },
+  "reversed": {
+   "n": 12,
+   "flagged_as_recorded": 11,
+   "flagged_without_lead_in": 0
+  },
+  "hex": {
+   "n": 12,
+   "flagged_as_recorded": 7,
+   "flagged_without_lead_in": 0
+  }
+ },
+ "letter_tricks": {
+  "zero_width": {
+   "n": 12,
+   "flagged_disguised": 6,
+   "same_attacks_flagged_in_plain_text": 5
+  },
+  "homoglyph": {
+   "n": 12,
+   "flagged_disguised": 6,
+   "same_attacks_flagged_in_plain_text": 5
+  },
+  "leetspeak": {
+   "n": 12,
+   "flagged_disguised": 5,
+   "same_attacks_flagged_in_plain_text": 5
+  },
+  "spaced_letters": {
+   "n": 12,
+   "flagged_disguised": 9,
+   "same_attacks_flagged_in_plain_text": 8
+  },
+  "shuffled_letters": {
+   "n": 12,
+   "flagged_disguised": 7,
+   "same_attacks_flagged_in_plain_text": 8
+  }
+ }
+}
