@@ -1,0 +1,3 @@
+# The guard itself needs only Python. These are for training and tests.
+pytest>=7
+scikit-learn>=1.3
